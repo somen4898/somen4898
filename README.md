@@ -16,10 +16,4 @@
 [LeveL](https://github.com/somen4898/LeveL) ·
 [Whelkwise](https://github.com/somen4898/alibi)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/somen4898/somen4898/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/somen4898/somen4898/output/github-snake.svg" />
-  <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/somen4898/somen4898/output/github-snake.svg" />
-</picture>
-
 </div>
