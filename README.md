@@ -13,7 +13,6 @@
 [ii-structure](https://github.com/somen4898/IntelligenceInterface) ·
 [Dry Run](https://github.com/somen4898/Dry-run) ·
 [Settl](https://github.com/somen4898/Settl) ·
-[LeveL](https://github.com/somen4898/LeveL) ·
 [Whelkwise](https://github.com/somen4898/alibi)
 
 </div>
