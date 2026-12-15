@@ -18,7 +18,7 @@ PROFILE = [
 ]
 
 PROJECTS = [
-    ("leastctx", "model routing and tool-call minimization for agents"),
+    ("withheld", "model routing and tool-call minimization for agents"),
     ("ii-structure", "structural code navigation for LLM agents"),
     ("Dry Run", "simulation testing harness for LangGraph agents"),
     ("Settl", "expense splitting with an AI chatbot"),

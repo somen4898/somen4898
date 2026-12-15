@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="508" viewBox="0 0 700 508" role="img" aria-label="Somen Bandishti: applied AI engineer. Projects: leastctx, ii-structure, Dry Run, Settl, LeveL, Whelkwise.">
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="508" viewBox="0 0 700 508" role="img" aria-label="Somen Bandishti: applied AI engineer. Projects: withheld, ii-structure, Dry Run, Settl, LeveL, Whelkwise.">
 <style>
 text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}
 .text{fill:#1f2328}
@@ -27,7 +27,7 @@ text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',mono
 <g class="l" style="animation-delay:0.82s"><text x="28" y="182" xml:space="preserve"><tspan class="text">  </tspan><tspan class="key">school    </tspan><tspan class="text">MSc Applied AI, University of Warwick</tspan></text></g>
 <g class="l" style="animation-delay:0.95s"><text x="28" y="208" xml:space="preserve"><tspan class="text">  </tspan><tspan class="key">based     </tspan><tspan class="text">Coventry, UK</tspan></text></g>
 <g class="l" style="animation-delay:1.21s"><text x="28" y="260" xml:space="preserve"><tspan class="prompt">&gt; </tspan><tspan class="fn">list_projects</tspan><tspan class="text">(</tspan><tspan class="string">pinned=True</tspan><tspan class="text">)</tspan></text></g>
-<g class="l" style="animation-delay:1.34s"><text x="28" y="286" xml:space="preserve"><tspan class="text">  </tspan><tspan class="name">leastctx       </tspan><tspan class="text">model routing and tool-call minimization for agents</tspan></text></g>
+<g class="l" style="animation-delay:1.34s"><text x="28" y="286" xml:space="preserve"><tspan class="text">  </tspan><tspan class="name">withheld       </tspan><tspan class="text">model routing and tool-call minimization for agents</tspan></text></g>
 <g class="l" style="animation-delay:1.47s"><text x="28" y="312" xml:space="preserve"><tspan class="text">  </tspan><tspan class="name">ii-structure   </tspan><tspan class="text">structural code navigation for LLM agents</tspan></text></g>
 <g class="l" style="animation-delay:1.60s"><text x="28" y="338" xml:space="preserve"><tspan class="text">  </tspan><tspan class="name">Dry Run        </tspan><tspan class="text">simulation testing harness for LangGraph agents</tspan></text></g>
 <g class="l" style="animation-delay:1.73s"><text x="28" y="364" xml:space="preserve"><tspan class="text">  </tspan><tspan class="name">Settl          </tspan><tspan class="text">expense splitting with an AI chatbot</tspan></text></g>
